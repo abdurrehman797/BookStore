@@ -10,7 +10,7 @@ A small online book store built with ASP.NET Web Forms (C#, .NET Framework 4.8) 
 - Shared master page for a consistent layout
 
 ## Run it
-1. Open `BookStore.sln` in Visual Studio 2022.
+1. Open `BookStore.slnx` in a recent version of Visual Studio (2022 17.13 or newer, or 2026).
 2. Add an empty database: right-click `App_Data` > Add > New Item > SQL Server Database, named `BookStore.mdf`.
 3. Run `database/01_create_tables_and_seed.sql` against it.
 4. Press Ctrl+F5, sign up, then run `database/02_make_admin.sql` (edit the username if needed) to make that account an Admin.
